@@ -1,2 +1,2 @@
 one = animeon.cc
-two = v6.animeon.co
+two = v7.animeon.co
